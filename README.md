@@ -13,4 +13,4 @@ How these pages are made:
 
 | Question | Last checked |
 |---|---|
-
+| [Which Vision Pro games work with PS VR2 Sense controllers?](answers/vision-pro-games-ps-vr2-sense-controllers.md) | 2026-12-14 |
