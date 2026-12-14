@@ -9,6 +9,10 @@ How these pages are made:
 - **Disclosure:** these guides are written by Adam Roszyk (100 Vision Apps), who makes some of the apps listed. Our apps are marked "(ours)" on every page, and each page names them at the top.
 - Spotted a wrong fact or a missing app? Open an issue with a link to the listing.
 
+## Data
+
+- [Vision Pro App Census (Dec 2026)](census/README.md): 1,437 apps sold only for Apple Vision Pro on the US App Store, from 820 developers. CSV, method and CC BY 4.0 license in [`census/`](census/).
+
 ## Answers (newest check first)
 
 | Question | Last checked |
