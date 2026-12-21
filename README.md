@@ -13,6 +13,7 @@ How these pages are made:
 
 | Question | Last checked |
 |---|---|
+| [Which Vision Pro apps work with the Logitech Muse?](answers/vision-pro-apps-logitech-muse.md) | 2026-12-21 |
 | [Which Vision Pro apps have a free trial and which are one-time purchases?](answers/vision-pro-apps-one-time-purchase.md) | 2026-12-16 |
 | [What should I install first on a new Vision Pro?](answers/first-apps-new-vision-pro.md) | 2026-12-15 |
 | [What are the best Apple Vision Pro apps for kids?](answers/best-vision-pro-apps-for-kids.md) | 2026-12-15 |
