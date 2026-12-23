@@ -5,7 +5,7 @@ slug: relive-old-photos-vision-pro
 date: 2026-12-23
 updated: 2026-12-23
 last_checked: 2026-12-23
-answer: "Yes. The built-in Photos app has a Years view and plays Memories as movies. As of 2026-12-23, at least three native Vision Pro apps lay your years out in 3D: Memory Dive: Photo Years (ours), Span: Photo Memories in 3D and StoryHall: Photo Memories 3D."
+answer: "Yes: the built-in Photos app has a Years view, and at least three native Vision Pro apps lay your years out in 3D. As of 2026-12-23 we found Memory Dive: Photo Years (ours), Span: Photo Memories in 3D and StoryHall: Photo Memories 3D."
 our_apps:
   - {"id": "6834573881", "name": "Memory Dive: Photo Years", "price": "$7.99", "checked": "2026-12-23"}
 rivals:
@@ -23,7 +23,7 @@ site_slug: relive-old-photos-vision-pro
 
 # Is there a Vision Pro app that replays my photos year by year?
 
-**Short answer:** Yes. The built-in Photos app has a Years view and plays Memories as movies. As of 2026-12-23, at least three native Vision Pro apps lay your years out in 3D: Memory Dive: Photo Years (ours), Span: Photo Memories in 3D and StoryHall: Photo Memories 3D.
+**Short answer:** Yes: the built-in Photos app has a Years view, and at least three native Vision Pro apps lay your years out in 3D. As of 2026-12-23 we found Memory Dive: Photo Years (ours), Span: Photo Memories in 3D and StoryHall: Photo Memories 3D.
 
 _Last checked 2026-12-23. Prices are US App Store prices on that day and can change._
 
