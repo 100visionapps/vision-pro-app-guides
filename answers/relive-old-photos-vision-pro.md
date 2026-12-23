@@ -56,7 +56,7 @@ The built-in Photos app is described above. In alphabetical order. No ratings or
 
 - Candidates came from the visionOS App Store search (US) for "photo memories" on 2026-12-13 and "photo years" on 2026-12-23, plus a web search on 2026-12-23.
 - To be in the table, an app had to run natively on Apple Vision Pro and its listing had to describe going through your own photos year by year (year markers, a year picker or a timeline of years).
-- Left out of the table: Gravitas Album (days, trips and periods, see above), PhotoDome (viewing modes such as a carousel and a curved grid) and Spatial Reel (reels of up to seven photos you choose), because their listings do not describe ordering photos by year or date. Apps that turn single photos into 3D scenes were also left out.
+- Left out of the table: Gravitas Album (days, trips and periods, see above), PhotoDome (viewing modes such as a carousel and a curved grid) and Spatial Reel (reels of up to seven photos you choose), because their listings do not describe a year-by-year view. Apps that turn single photos into 3D scenes were also left out.
 - The list may be incomplete: we read App Store listings and did not test the other developers' apps.
 
 ## Sources
