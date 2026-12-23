@@ -41,11 +41,10 @@ What Apple's page does not describe is your years laid out around you in 3D. Tha
 |---|---|---|---|---|
 | Gravitas Album | Its Memories mode shows photos and videos from the same day, trip or period together in a spatial environment. The listing does not mention a year-by-year view. | $4.99 | visionOS 26.0 or later; input not stated | [App Store](https://apps.apple.com/us/app/gravitas-album/id6756777777) |
 | Memory Dive: Photo Years (ours) | Lays out your photo library as a corridor of prints through time; pinch a year to go straight to it. Also a globe of the places you photographed, and one photo's whole day. | $7.99 | visionOS 26.0 or later; pinch and drag | [App Store](https://apps.apple.com/app/id6834573881?pt=118868111&ct=100va-gh-answers&mt=8) |
-| Photos (built in, by Apple) | Library by months, years and all photos; Memories set to music that you watch like a movie. | Built in | Comes with Apple Vision Pro | [Apple Support](https://support.apple.com/guide/apple-vision-pro/view-photos-and-videos-tanf794e3fef/visionos) |
 | Span: Photo Memories in 3D | A corridor in a cathedral or abbey ruin with year markers in the floor, a year picker and auto-walk. It groups trips and days from your library; a memory joins only after you accept it. Free to download; the App Store lists one in-app purchase, Throwback Gallery Unlimited, $17.99. | Free | visionOS 27.0 or later; also reads your Calendar for milestones and trips | [App Store](https://apps.apple.com/us/app/span-photo-memories-in-3d/id6756080345) |
 | StoryHall: Photo Memories 3D | Ten experiences, including Life Timeline, "your years laid out over the sea at sunset". Free to download with a sample museum and the core experiences; StoryHall Pro (yearly with a 7-day free trial, or lifetime) unlocks every experience for your own museums and removes the limits. | Free | visionOS 26.0 or later; input not stated | [App Store](https://apps.apple.com/us/app/storyhall-photo-memories-3d/id6840711683) |
 
-In alphabetical order. No ratings or rankings. "Not stated" means the App Store listing does not say.
+The built-in Photos app is described above. In alphabetical order. No ratings or rankings. "Not stated" means the App Store listing does not say.
 
 ## How they differ
 
