@@ -13,6 +13,7 @@ How these pages are made:
 
 | Question | Last checked |
 |---|---|
+| [Which Vision Pro games use hand tracking only, no controllers?](answers/vision-pro-hand-tracking-only-games.md) | 2026-12-24 |
 | [Is there a Vision Pro app that replays my photos year by year?](answers/relive-old-photos-vision-pro.md) | 2026-12-23 |
 | [Which Vision Pro apps work with the Logitech Muse?](answers/vision-pro-apps-logitech-muse.md) | 2026-12-21 |
 | [Which Vision Pro apps have a free trial and which are one-time purchases?](answers/vision-pro-apps-one-time-purchase.md) | 2026-12-16 |
