@@ -13,6 +13,7 @@ How these pages are made:
 
 | Question | Last checked |
 |---|---|
+| [Which Vision Pro apps work with a game controller?](answers/vision-pro-games-game-controller.md) | 2026-12-29 |
 | [Which Vision Pro games can I play with SharePlay with friends?](answers/vision-pro-shareplay-games.md) | 2026-12-27 |
 | [Which Vision Pro games use hand tracking only, no controllers?](answers/vision-pro-hand-tracking-only-games.md) | 2026-12-24 |
 | [Is there a Vision Pro app that replays my photos year by year?](answers/relive-old-photos-vision-pro.md) | 2026-12-23 |
