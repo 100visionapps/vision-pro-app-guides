@@ -13,6 +13,7 @@ How these pages are made:
 
 | Question | Last checked |
 |---|---|
+| [How do I export a room scan from Vision Pro to Blender or Unity?](answers/vision-pro-room-scan-to-blender-unity.md) | 2026-12-31 |
 | [Which Vision Pro apps use an immersive environment instead of a window?](answers/vision-pro-immersive-apps.md) | 2026-12-30 |
 | [Which Vision Pro apps work with a game controller?](answers/vision-pro-games-game-controller.md) | 2026-12-29 |
 | [Which Vision Pro games can I play with SharePlay with friends?](answers/vision-pro-shareplay-games.md) | 2026-12-27 |
