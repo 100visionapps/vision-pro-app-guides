@@ -78,7 +78,7 @@ In alphabetical order. No ratings or rankings. "Not stated" means the App Store 
 ## How we picked
 
 - We started from the 1,437 Vision Pro-only apps in our App Store count of 2026-12-14. On 2026-12-31 we read the US listings that still answered and searched them for scanning words together with export or 3D file formats. We also ran App Store searches such as "3d scanner vision pro" and "room scan usdz vision pro".
-- An app is in the table if its listing says that it scans or captures the space around you on Vision Pro and that you can export the result.
+- An app is in the table if its listing says that it scans or captures the space around you on Vision Pro, that you can export the result, and it either names a 3D file format or is about scanning rooms or sites.
 - Left out: SurfaceScanVisionStandard and CamouflageMeshVision, whose listings are not about scanning rooms, and name no 3D file format. RealityMesh, Magic Room and SpatialMeshHandTrack show a mesh of the room, but their listings mention no export.
 - Not covered: iPhone and iPad scanning apps such as Polycam, Scaniverse and 3d Scanner App.
 - We read the listings and manuals. We did not test the other developers' apps.
